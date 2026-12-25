@@ -1,0 +1,4 @@
+dataset,level,pct_removed,graph_a,graph_b,ARI,ARI_std
+coauthorship,5,5.0,core,periphery,0.019207607836778207,0.0013451548807742802
+coauthorship,5,5.0,full,core,0.14896219449055143,0.002780400890635704
+coauthorship,5,5.0,full,periphery,0.1474451575906894,0.004548533476871802

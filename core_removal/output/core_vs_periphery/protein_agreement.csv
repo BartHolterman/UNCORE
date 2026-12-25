@@ -1,0 +1,4 @@
+dataset,level,pct_removed,graph_a,graph_b,ARI,ARI_std
+protein,5,5.0,core,periphery,0.08896421789038343,0.0041027197266340605
+protein,5,5.0,full,core,0.44600596018360966,0.029466026873932856
+protein,5,5.0,full,periphery,0.293796964493351,0.020068577187306338

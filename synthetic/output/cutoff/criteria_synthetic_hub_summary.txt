@@ -1,0 +1,31 @@
+Cut-off criteria on 120 synthetic sweeps (affiliation_core, hub core, degree ranker, 2 seeds, 5 config reps).
+
+ARI-optimal fraction vs planted core size:
+  planted    1%  oracle median    0%  (IQR 0-0), core exhausted at 1%
+  planted    2%  oracle median    0%  (IQR 0-0), core exhausted at 2%
+  planted    5%  oracle median    0%  (IQR 0-0), core exhausted at 5%
+  planted   10%  oracle median    0%  (IQR 0-0), core exhausted at 10%
+  planted   15%  oracle median    0%  (IQR 0-0), core exhausted at 15%
+
+criterion        median_regret  mean_regret  #harm  median|pick-planted|  median|pick-oracle|
+fixed_5          0.177          0.272       115/120    4.0                  5.0
+fixed_10         0.316          0.381       119/120    5.0                 10.0
+absQ_max         0.000          0.001         0/120    5.0                  0.0
+absQ_first_peak  0.000          0.001         0/120    5.0                  0.0
+rawQ_max         0.000          0.161        23/120   10.0                  0.0
+lcc_0.95         0.428          0.443       120/120   15.0                 25.0
+lcc_0.90         0.623          0.547       120/120   17.5                 25.0
+ncomm_1.5x       0.204          0.222       108/120    8.5                 13.5
+
+absQ_max pick by planted core size (median, IQR) and regret:
+  planted    1%  pick    0% (0-0)  regret median 0.000 mean 0.005
+  planted    2%  pick    0% (0-0)  regret median 0.000 mean 0.000
+  planted    5%  pick    0% (0-0)  regret median 0.000 mean 0.000
+  planted   10%  pick    0% (0-0)  regret median 0.000 mean 0.000
+  planted   15%  pick    0% (0-0)  regret median 0.000 mean 0.000
+fixed_5 regret by planted core size:
+  planted    1%  regret median 0.141 mean 0.223  #harm 21/24
+  planted    2%  regret median 0.355 mean 0.394  #harm 24/24
+  planted    5%  regret median 0.343 mean 0.469  #harm 24/24
+  planted   10%  regret median 0.211 mean 0.211  #harm 23/24
+  planted   15%  regret median 0.044 mean 0.064  #harm 23/24

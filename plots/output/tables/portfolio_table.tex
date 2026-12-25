@@ -1,0 +1,26 @@
+\begin{table}[t]
+  \centering\small
+  \begin{tabular}{lrrrrr}
+    \toprule
+    Network & Baseline & $\Delta$ARI & Core & Core & Bundle \\
+            & ARI      & @ 5\%       & concentration & participation & size \\
+    \midrule
+    LEGO & 0.087 & $+0.203$ & 0.85 & 0.60 & 37 \\
+    20 Newsgroups & 0.076 & $+0.083$ & 0.54 & 0.82 & 55 \\
+    MTG & 0.077 & $+0.062$ & 0.34 & 0.76 & 19 \\
+    \midrule
+    Recipes & 0.293 & $-0.094$ & 0.73 & 0.72 & 10 \\
+    Co-authorship & 0.009 & $-0.005$ & 0.19 & 0.50 & 6 \\
+    Protein & 0.063 & $-0.042$ & 0.29 & 0.17 & 3 \\
+    Corporate & 0.376 & $-0.369$ & 0.15 & 0.12 & 10 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Removal outcome and structural properties of the seven
+  networks, ordered by outcome (the three networks where removal helps
+  above the rule). $\Delta$ARI is the change at the fixed 5\% removal
+  fraction under the degree score. Core concentration is the share of
+  edges on the top 5\% of items by degree; core participation is the
+  label-free participation of that core over the detector's baseline
+  communities; bundle size is the median number of items per container.}
+  \label{tab:portfolio}
+\end{table}

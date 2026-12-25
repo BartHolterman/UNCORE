@@ -1,0 +1,52 @@
+Pre-registered label-free predictions (should_i_remove.py 3-gate rule), 2026-10-13 11:13:48; no ARI computed before this file was written.
+
+=================== movielens
+=== should-I-remove diagnosis: movielens ===
+  concentration (top-5% edge share) : 0.24   [core exists?  need >= 0.3]
+  participation (label-free, bridge): 0.85   [bridge not hub?  need >= 0.4]
+  bundle size (median comps/cont.)  : 124   [survive removal?  need >= 13]
+  (detected 4 baseline communities)
+  gates: FAIL core_exists (conc>=0.30)  PASS bridge_not_hub (part>=0.40)  PASS bundles_survive (bundle>=13)
+  --> VERDICT: core removal LITTLE / NO EFFECT
+      reason : no concentrated core worth removing
+
+=================== pollinators
+=== should-I-remove diagnosis: pollinators ===
+  concentration (top-5% edge share) : 0.36   [core exists?  need >= 0.3]
+  participation (label-free, bridge): 0.71   [bridge not hub?  need >= 0.4]
+  bundle size (median comps/cont.)  : 18   [survive removal?  need >= 13]
+  (detected 8 baseline communities)
+  gates: PASS core_exists (conc>=0.30)  PASS bridge_not_hub (part>=0.40)  PASS bundles_survive (bundle>=13)
+  --> VERDICT: core removal HELPS
+      reason : concentrated BRIDGE core + large bundles: removing it reveals the communities
+
+=================== sider
+=== should-I-remove diagnosis: sider ===
+  concentration (top-5% edge share) : 0.58   [core exists?  need >= 0.3]
+  participation (label-free, bridge): 0.89   [bridge not hub?  need >= 0.4]
+  bundle size (median comps/cont.)  : 69   [survive removal?  need >= 13]
+  (detected 7 baseline communities)
+  gates: PASS core_exists (conc>=0.30)  PASS bridge_not_hub (part>=0.40)  PASS bundles_survive (bundle>=13)
+  --> VERDICT: core removal HELPS
+      reason : concentrated BRIDGE core + large bundles: removing it reveals the communities
+
+=================== airports
+=== should-I-remove diagnosis: airports ===
+  concentration (top-5% edge share) : 0.31   [core exists?  need >= 0.3]
+  participation (label-free, bridge): 0.53   [bridge not hub?  need >= 0.4]
+  bundle size (median comps/cont.)  : 2   [survive removal?  need >= 13]
+  (detected 28 baseline communities)
+  gates: PASS core_exists (conc>=0.30)  PASS bridge_not_hub (part>=0.40)  FAIL bundles_survive (bundle>=13)
+  --> VERDICT: core removal HURTS
+      reason : bundles are too small; removing the core OVER-SEGMENTS the graph
+
+=================== debian
+=== should-I-remove diagnosis: debian ===
+  concentration (top-5% edge share) : 0.67   [core exists?  need >= 0.3]
+  participation (label-free, bridge): 0.34   [bridge not hub?  need >= 0.4]
+  bundle size (median comps/cont.)  : 3   [survive removal?  need >= 13]
+  (detected 144 baseline communities)
+  gates: PASS core_exists (conc>=0.30)  FAIL bridge_not_hub (part>=0.40)  FAIL bundles_survive (bundle>=13)
+  --> VERDICT: core removal HURTS
+      reason : the core is a HUB (sits inside communities); removing it strands them
+

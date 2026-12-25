@@ -1,0 +1,13 @@
+network,group,objects,items,edges,label_groups,labelled_share,top_item,top_item_share_of_objects,concentration_top5,median_bundle
+newsgroups,original,18298,8478,1473543,20,1.0,the,0.861,0.54,55.0
+recipes,original,39752,6714,428227,20,1.0,salt,0.454,0.73,10.0
+lego,original,13934,38620,876061,130,1.0,3023,0.585,0.851,37.0
+protein,original,2449,2821,10882,14,0.457,Q13547,0.03,0.292,3.0
+mtg,original,1816,16568,47800,217,1.0,Mountain,0.327,0.343,19.0
+coauthorship,original,5275,23413,35650,61,1.0,Yang Liu,0.009,0.193,6.0
+corporate,original,31973,503538,585911,127,1.0,P042032661,0.004,0.15,10.0
+movielens,held-out,3706,6040,1000209,18,0.508,u4169,0.624,0.239,123.5
+pollinators,held-out,455,1427,15254,78,1.0,Bombus americanorum,0.527,0.363,18.0
+sider,held-out,1430,4251,145321,14,0.667,C0027497,0.844,0.575,69.0
+debian,held-out,58307,37340,301803,58,1.0,libc6,0.393,0.667,3.0
+airports,held-out,3413,566,19456,225,0.953,AA,0.127,0.311,2.0

@@ -1,0 +1,81 @@
+lego: ARI / NMI of the set-side partition vs labels, no removal vs 5 % top-degree removal (same filtered graph)
+
+detector                                             ARI 0%   ARI 5%    dARI   NMI 0%  NMI 5%  n_comm 0% n_comm 5%  seeds
+Barber-LV (bipartite modularity)                      0.085    0.288  +0.203    0.356   0.595        118      2207  5
+Infomap (bipartite flow)                              0.004    0.183  +0.179    0.185   0.601        783      1811  1
+SBM, no degree correction                             0.227    0.137  -0.090    0.536   0.504         99        65  3
+degree-corrected SBM                                  0.340    0.181  -0.159    0.631   0.536         81        62  3
+nested degree-corrected SBM, level 0                  0.212    0.120  -0.092    0.628   0.551        235       223  3
+nested degree-corrected SBM, best level (oracle)      0.246    0.169  -0.077    0.557   0.495         59        66  3
+Louvain on the weighted projection                    0.044    0.188  +0.144    0.244   0.523          7      2081  5
+Louvain on the 1/(d-1)-weighted projection            0.058    0.254  +0.196    0.309   0.577         15      2093  5
+
+newsgroups: ARI / NMI of the set-side partition vs labels, no removal vs 5 % top-degree removal (same filtered graph)
+
+detector                                             ARI 0%   ARI 5%    dARI   NMI 0%  NMI 5%  n_comm 0% n_comm 5%  seeds
+Barber-LV (bipartite modularity)                      0.083    0.154  +0.071    0.240   0.336          7        97  5
+Infomap (bipartite flow)                              0.000    0.000  +0.000    0.000   0.001          1         2  1
+SBM, no degree correction                             0.106    0.156  +0.050    0.332   0.406         58        64  3
+degree-corrected SBM                                  0.253    0.321  +0.068    0.454   0.475         50        41  3
+nested degree-corrected SBM, level 0                  0.226    0.262  +0.036    0.444   0.465         79        72  3
+nested degree-corrected SBM, best level (oracle)      0.226    0.263  +0.037    0.444   0.446         79        51  3
+Louvain on the weighted projection                    0.016    0.134  +0.118    0.052   0.349          3        94  5
+Louvain on the 1/(d-1)-weighted projection            0.146    0.176  +0.030    0.398   0.435          6        95  5
+
+mtg: ARI / NMI of the set-side partition vs labels, no removal vs 5 % top-degree removal (same filtered graph)
+
+detector                                             ARI 0%   ARI 5%    dARI   NMI 0%  NMI 5%  n_comm 0% n_comm 5%  seeds
+Barber-LV (bipartite modularity)                      0.077    0.136  +0.059    0.425   0.517         37        57  5
+Infomap (bipartite flow)                              0.013    0.123  +0.109    0.480   0.646        255       279  1
+SBM, no degree correction                             0.093    0.104  +0.011    0.451   0.472         26        27  3
+degree-corrected SBM                                  0.107    0.092  -0.015    0.472   0.429         28        22  3
+nested degree-corrected SBM, level 0                  0.118    0.108  -0.010    0.557   0.559         91        85  3
+nested degree-corrected SBM, best level (oracle)      0.122    0.110  -0.012    0.486   0.522         42        64  3
+Louvain on the weighted projection                    0.006    0.072  +0.066    0.147   0.399          6        27  5
+Louvain on the 1/(d-1)-weighted projection            0.076    0.091  +0.015    0.436   0.440         20        30  5
+
+recipes: ARI / NMI of the set-side partition vs labels, no removal vs 5 % top-degree removal (same filtered graph)
+
+detector                                             ARI 0%   ARI 5%    dARI   NMI 0%  NMI 5%  n_comm 0% n_comm 5%  seeds
+Barber-LV (bipartite modularity)                      0.283    0.199  -0.085    0.350   0.267         18      2789  5
+Infomap (bipartite flow)                             -0.000   -0.003  -0.003    0.010   0.141        137      1712  1
+SBM, no degree correction                             0.204    0.074  -0.130    0.407   0.227         39         7  3
+degree-corrected SBM                                  0.209    0.077  -0.132    0.424   0.220         44        12  3
+nested degree-corrected SBM, level 0                  0.174    0.076  -0.097    0.405   0.226         59        10  3
+nested degree-corrected SBM, best level (oracle)      0.277    0.076  -0.201    0.378   0.226         12        10  3
+Louvain on the weighted projection                    0.089    0.157  +0.068    0.154   0.248          5      2777  5
+Louvain on the 1/(d-1)-weighted projection            0.376    0.249  -0.127    0.459   0.314          6      2781  5
+
+coauthorship: ARI / NMI of the set-side partition vs labels, no removal vs 5 % top-degree removal (same filtered graph)
+
+detector                                             ARI 0%   ARI 5%    dARI   NMI 0%  NMI 5%  n_comm 0% n_comm 5%  seeds
+Barber-LV (bipartite modularity)                      0.009    0.003  -0.006    0.133   0.228        132      1182  5
+Infomap (bipartite flow)                              0.003    0.002  -0.001    0.295   0.326       1206      1949  1
+SBM, no degree correction                             0.003   -0.001  -0.004    0.027   0.014         14         6  3
+degree-corrected SBM                                  0.000    0.000  +0.000    0.000   0.000          1         1  3
+nested degree-corrected SBM, level 0                  0.000    0.000  +0.000    0.000   0.000          1         1  3
+nested degree-corrected SBM, best level (oracle)      0.000    0.000  +0.000    0.000   0.000          1         1  3
+Louvain on the weighted projection                    0.011    0.004  -0.007    0.091   0.218         51      1124  5
+Louvain on the 1/(d-1)-weighted projection            0.013    0.004  -0.009    0.101   0.218         62      1124  5
+
+protein: ARI / NMI of the set-side partition vs labels, no removal vs 5 % top-degree removal (same filtered graph)
+
+detector                                             ARI 0%   ARI 5%    dARI   NMI 0%  NMI 5%  n_comm 0% n_comm 5%  seeds
+Barber-LV (bipartite modularity)                      0.065    0.021  -0.044    0.334   0.316         51       329  5
+Infomap (bipartite flow)                              0.031    0.027  -0.004    0.362   0.360        191       323  1
+SBM, no degree correction                             0.037    0.043  +0.006    0.229   0.157         29        16  3
+degree-corrected SBM                                  0.039    0.043  +0.004    0.227   0.165         21        16  3
+nested degree-corrected SBM, level 0                  0.027    0.036  +0.008    0.306   0.246         62        44  3
+nested degree-corrected SBM, best level (oracle)      0.085    0.048  -0.037    0.167   0.186         10        31  3
+Louvain on the weighted projection                    0.084    0.026  -0.058    0.344   0.305         30       313  5
+Louvain on the 1/(d-1)-weighted projection            0.085    0.025  -0.060    0.342   0.296         33       313  5
+
+corporate: ARI / NMI of the set-side partition vs labels, no removal vs 5 % top-degree removal (same filtered graph)
+
+detector                                             ARI 0%   ARI 5%    dARI   NMI 0%  NMI 5%  n_comm 0% n_comm 5%  seeds
+Barber-LV (bipartite modularity)                      0.384    0.007  -0.377    0.633   0.497        464     16128  5
+Infomap (bipartite flow)                              0.007    0.009  +0.002    0.526   0.502      11236     20155  1
+degree-corrected SBM                                  0.041    0.000  -0.041    0.152   0.000         33         1  3
+Louvain on the weighted projection                    0.478    0.016  -0.461    0.684   0.490         86     15867  5
+Louvain on the 1/(d-1)-weighted projection            0.659    0.016  -0.643    0.735   0.490        110     15867  5
+

@@ -1,0 +1,4 @@
+dataset,level,pct_removed,graph_a,graph_b,ARI,ARI_std
+debian,5,5.0,core,periphery,0.08623578711246024,0.003252873862594373
+debian,5,5.0,full,core,0.5869483425567715,0.07679090091956871
+debian,5,5.0,full,periphery,0.09873078468568605,0.00567571294307537

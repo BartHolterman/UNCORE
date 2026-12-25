@@ -1,0 +1,12 @@
+# Python 3.12. Versions are the ones every result in this repository was produced with.
+numpy==2.4.1
+pandas==2.3.3
+scipy==1.17.0
+scikit-learn==1.8.0
+networkx==3.6.1
+igraph==1.0.0
+infomap==2.14.0
+matplotlib==3.10.8
+# The two stochastic block models of Section 5.3.3 (core_removal/pipelines/sbm_variants.py)
+# need graph-tool, which is not on PyPI: use a separate conda/micromamba environment
+# (graph-tool 2.98, numpy, scikit-learn), see README.md.

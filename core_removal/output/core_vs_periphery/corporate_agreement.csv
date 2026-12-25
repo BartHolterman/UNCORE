@@ -1,0 +1,4 @@
+dataset,level,pct_removed,graph_a,graph_b,ARI,ARI_std
+corporate,5,5.0,core,periphery,0.007934734943261943,0.0003757856028748088
+corporate,5,5.0,full,core,0.4764649620800753,0.019834780872117902
+corporate,5,5.0,full,periphery,0.014635688971593947,0.0008796142798098189

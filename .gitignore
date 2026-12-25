@@ -1,0 +1,33 @@
+# Raw data: not committed (size / licences). README.md says where each file comes from.
+data/*
+!data/part_categories.csv
+
+# Intermediate graph exports for the graph-tool and Infomap runs
+# (regenerate with core_removal/pipelines/export_for_sbm.py).
+core_removal/output/sbm_export/
+
+# Large by-products of the sweeps that no figure or table reads.
+**/community_summary.csv
+**/null_results.csv
+**/null_aggregated.csv
+core_removal/output/core_vs_periphery/partitions/
+core_removal/output/cutoff/*_rankings.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Per-director betweenness cache of the non-public corporate data (regenerate with
+# corporate/pipelines/rankers_sweep_betweenness.py).
+corporate/output/degree_vs_bridge/betw_rank_country.csv
+
+# Thesis and slides: not published with the code.
+docs/

@@ -1,0 +1,51 @@
+synthetic bridge core (p_bridge=1): n=120, criterion=absQ_max, "helps" = oracle ARI - baseline > 0.01
+                     criterion removes   criterion refuses (pick 0)
+  removal helps          116                   0
+  removal does not         4                   0
+  accuracy 0.967; removes-but-harms (dARI<0 at pick): 3/120 removals, worst dARI -0.051
+  mean dARI at pick +0.208; mean oracle benefit +0.214
+
+synthetic bridge core (p_bridge=1): n=120, criterion=fixed_5, "helps" = oracle ARI - baseline > 0.01
+                     criterion removes   criterion refuses (pick 0)
+  removal helps          116                   0
+  removal does not         4                   0
+  accuracy 0.967; removes-but-harms (dARI<0 at pick): 12/120 removals, worst dARI -0.112
+  mean dARI at pick +0.097; mean oracle benefit +0.214
+
+synthetic hub core (p_bridge=0): n=120, criterion=absQ_max, "helps" = oracle ARI - baseline > 0.01
+                     criterion removes   criterion refuses (pick 0)
+  removal helps            0                   4
+  removal does not         0                 116
+  accuracy 0.967; removes-but-harms (dARI<0 at pick): 0/0 removals, worst dARI +0.000
+  mean dARI at pick +0.000; mean oracle benefit +0.001
+
+synthetic hub core (p_bridge=0): n=120, criterion=fixed_5, "helps" = oracle ARI - baseline > 0.01
+                     criterion removes   criterion refuses (pick 0)
+  removal helps            4                   0
+  removal does not       116                   0
+  accuracy 0.033; removes-but-harms (dARI<0 at pick): 115/120 removals, worst dARI -0.969
+  mean dARI at pick -0.271; mean oracle benefit +0.001
+
+synthetic POOLED bridge + hub: n=240, criterion=absQ_max, "helps" = oracle ARI - baseline > 0.01
+                     criterion removes   criterion refuses (pick 0)
+  removal helps          116                   4
+  removal does not         4                 116
+  accuracy 0.967; removes-but-harms (dARI<0 at pick): 3/120 removals, worst dARI -0.051
+  mean dARI at pick +0.104; mean oracle benefit +0.108
+
+real networks (degree ranker, 7 datasets): n=7, criterion=absQ_max, "helps" = oracle ARI - baseline > 0.01
+                     criterion removes   criterion refuses (pick 0)
+  removal helps            2                   1
+  removal does not         1                   3
+  accuracy 0.714; removes-but-harms (dARI<0 at pick): 1/3 removals, worst dARI -0.008
+  mean dARI at pick +0.038; mean oracle benefit +0.054
+  per dataset: lego pick 5% (oracle 8%, benefit +0.215, dARI +0.203), newsgroups pick 20% (oracle 7%, benefit +0.081, dARI +0.073), mtg pick 0% (oracle 8%, benefit +0.077, dARI +0.000), recipes pick 1% (oracle 0.5%, benefit +0.004, dARI -0.008), coauthorship pick 0% (oracle 0%, benefit +0.000, dARI +0.000), protein pick 0% (oracle 0%, benefit +0.000, dARI +0.000), corporate pick 0% (oracle 0%, benefit +0.000, dARI +0.000)
+
+real networks (degree ranker, 7 datasets): n=7, criterion=fixed_5, "helps" = oracle ARI - baseline > 0.01
+                     criterion removes   criterion refuses (pick 0)
+  removal helps            3                   0
+  removal does not         4                   0
+  accuracy 0.429; removes-but-harms (dARI<0 at pick): 4/7 removals, worst dARI -0.377
+  mean dARI at pick -0.025; mean oracle benefit +0.054
+  per dataset: lego pick 5% (oracle 8%, benefit +0.215, dARI +0.203), newsgroups pick 5% (oracle 7%, benefit +0.081, dARI +0.071), mtg pick 5% (oracle 8%, benefit +0.077, dARI +0.059), recipes pick 5% (oracle 0.5%, benefit +0.004, dARI -0.085), coauthorship pick 5% (oracle 0%, benefit +0.000, dARI -0.006), protein pick 5% (oracle 0%, benefit +0.000, dARI -0.044), corporate pick 5% (oracle 0%, benefit +0.000, dARI -0.377)
+
